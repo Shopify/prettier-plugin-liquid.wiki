@@ -1,5 +1,7 @@
 This package exposes a `standalone.js` that can be used alongside Prettier's own `standalone.js` to make the Liquid plugin work in browsers without a compile step.
 
+## With a npm CDN
+
 First, grab both standalone scripts from an npm CDN like [unpkg](https://unpkg.com/):
 
 ```html
