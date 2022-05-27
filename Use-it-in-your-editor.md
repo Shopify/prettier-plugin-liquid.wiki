@@ -19,13 +19,13 @@ The code formatter is baked into the extension. But since it is still in _dev pr
 2. In your `settings.json` configuration file (Command palette > `Preferences: Open Settings (JSON)`), add the following settings to turn on the feature.
     ```json
     {
-      "shopifyLiquid.formatterDevPreview": true
+      "shopifyLiquid.formatterDevPreview": true,
     }
     ```
    1. (Optional) If you'd like to turn on format-on-save, add the following:
       ```json
       {
-        "shopifyLiquid.formatterDevPreview": true
+        "shopifyLiquid.formatterDevPreview": true,
         "[liquid]": {
           "editor.defaultFormatter": "Shopify.theme-check-vscode",
           "editor.formatOnSave": true
