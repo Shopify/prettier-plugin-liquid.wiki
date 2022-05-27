@@ -13,7 +13,7 @@ You have two options:
 
 ### From the Shopify Liquid extension
 
-The code formatter is baked into the extension. But since it is still in _dev preview_. It is opt-in.
+The code formatter is baked into the extension. But, since it is still in _dev preview_, it is opt-in.
 
 1. [Install the Shopify Liquid VS Code extension](https://shopify.dev/themes/tools/theme-check/vscode).
 2. In your `settings.json` configuration file (Command palette > `Preferences: Open Settings (JSON)`), add the following settings to turn on the feature.
