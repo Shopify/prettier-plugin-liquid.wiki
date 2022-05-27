@@ -15,7 +15,7 @@ Welcome to the prettier-plugin-liquid wiki!
 
 - [Contributing](https://github.com/Shopify/prettier-plugin-liquid/blob/main/CONTRIBUTING.md)
 - [Parser overview](https://github.com/Shopify/prettier-plugin-liquid/blob/main/HOW_IT_WORKS.md)
-- [Whitespace handling overview](https://github.com/Shopify/prettier-plugin-liquid/blob/docs/whitespace-handling.md)
+- [Whitespace handling overview](https://github.com/Shopify/prettier-plugin-liquid/blob/main/docs/whitespace-handling.md)
 
 ### Learn about the principles behind this plugin
 
