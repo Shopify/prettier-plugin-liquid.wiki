@@ -45,7 +45,7 @@ The code formatter is baked into the extension. But since it is still in _dev pr
    yarn add -D prettier @shopify/prettier-plugin-liquid
    ```
 
-   **Note:** because of the implementation details of this plugin, the installation **must be local** to the repository (cannot be a global install).
+   **Note:** the installation **must be local** to the repository (cannot be a global install).
 
 2. Install the [Prettier VS Code extension](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode).
 3. From any Liquid file, you can `Format Document`:
