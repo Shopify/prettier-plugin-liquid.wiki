@@ -2,7 +2,9 @@
 
 You might work in a big team and would like to make it super easy for everyone to maintain a code style.
 
-Using a pre-commit hook will make it so prettier will run on files that were changed, before a commit is even made.
+Setting up a pre-commit hook will make it so prettier will run on files that were changed before a commit is even made. 
+
+Even if your coworker hasn't setup prettier in their editor.
 
 ## How do I set them up?
 
