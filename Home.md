@@ -11,6 +11,10 @@ Welcome to the prettier-plugin-liquid wiki!
 - [As a precommit hook](https://github.com/shopify/prettier-plugin-liquid/wiki/Use-it-as-a-precommit-hook)
 - [With a bundler](https://github.com/shopify/prettier-plugin-liquid/wiki/Use-it-with-a-bundler)
 
+### Configurations
+
+- See [README](https://github.com/Shopify/prettier-plugin-liquid/blob/main/README.md#configuration)
+
 ## For contributors
 
 - [Contributing](https://github.com/Shopify/prettier-plugin-liquid/blob/main/CONTRIBUTING.md)
