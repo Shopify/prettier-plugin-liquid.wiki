@@ -18,4 +18,4 @@ Even if your coworkers haven't setup prettier in their editor.
    yarn add -D prettier @shopify/prettier-plugin-liquid
    ```
 
-2. Follow the [official instructions from prettier](prettier @shopify/prettier-plugin-liquid) on how to setup a pre-commit hook.
+2. Follow the [official instructions from prettier](https://prettier.io/docs/en/precommit.html) on how to setup a pre-commit hook.
