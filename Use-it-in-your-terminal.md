@@ -7,17 +7,19 @@ You can add prettier as a script in your `package.json`,
 ```json
 {
   "scripts": {
-    "prettier": "prettier"
+    "format": "prettier --write '**/*.liquid'"
   }
 }
 ```
 
-and then run it via
+And then format all your Liquid files like this:
 
 ```bash
-yarn run prettier path/to/file.liquid --write
-# or
-npm run prettier -- path/to/file.liquid --write
+# npm way
+npm run format
+
+# yarn way
+yarn format
 ```
 
 ## As a global dependency
