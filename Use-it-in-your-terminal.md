@@ -7,7 +7,7 @@ You can add prettier as a script in your `package.json`,
 ```json
 {
   "scripts": {
-    "format": "prettier --write '**/*.liquid'"
+    "format": "prettier --plugin=@shopify/prettier-plugin-liquid --write '**/*.liquid'"
   }
 }
 ```
