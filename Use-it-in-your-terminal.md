@@ -27,5 +27,5 @@ yarn format
 If you installed the plugin globally, run
 
 ```bash
-prettier path/to/file.liquid --write
+prettier --plugin=@shopify/prettier-plugin-liquid path/to/file.liquid --write
 ```
